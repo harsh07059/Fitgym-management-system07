@@ -28,7 +28,7 @@ const Sales = () => {
   const salesData = [
     {
       id: '#1',
-      name: 'Samruddhi',
+      name: 'Anjali',
       gender: 'Female',
       contact: '91-1234567890',
       membership: 'FITNESS-1M 01-Jun-2025 to 01-Jul-2026',
@@ -39,7 +39,7 @@ const Sales = () => {
     },
     {
       id: '#2',
-      name: 'Nikhil',
+      name: 'Rohit',
       gender: 'Male',
       contact: '91-1234567890',
       membership: 'PT 1 Month',

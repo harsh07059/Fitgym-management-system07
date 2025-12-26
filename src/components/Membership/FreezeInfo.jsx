@@ -7,7 +7,7 @@ const FreezeInfo = () => {
   const freezeData = [
     {
       id: '#1',
-      name: 'Samruddhi',
+      name: 'Anjali',
       gender: 'Female',
       contact: '91-1234567890',
       group: 'Evening',
@@ -20,7 +20,7 @@ const FreezeInfo = () => {
     },
     {
       id: '#2',
-      name: 'Nikhil',
+      name: 'Rohit',
       gender: 'Male',
       contact: '91-1234567890',
       group: 'Evening',
